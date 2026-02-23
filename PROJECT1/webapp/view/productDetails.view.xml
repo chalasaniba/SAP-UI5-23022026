@@ -1,0 +1,45 @@
+<mvc:View controllerName="project1.controller.productDetails"
+    
+xmlns:mvc="sap.ui.core.mvc"
+  xmlns:f="sap.ui.layout.form"
+  xmlns="sap.m">
+
+  <Page id="idLbl" title="Product Details">
+    <content>
+
+      <!-- Bind the form to a specific entity -->
+      <f:SimpleForm
+        id="ProductForm"
+        editable="false"
+        layout="ResponsiveGridLayout"
+        labelSpanL="3"
+        labelSpanM="3"
+        columnsL="1"
+        columnsM="1"
+        width="100%">
+
+        <Label id="idLbl1" text="Product ID"/>
+        <Text id="idLbl11" text="{ProductID}"/>
+        <Link id="idLProdId" text="{ProductID}" press="onOrdPerProd"/>
+
+        <Label id="idLbl2" text="Product Name"/>
+        <Text id="idLbl12" text="{ProductName}"/>
+
+        <Label id="idLbl3" text="Supplier ID"/>
+        <Text id="idLbl13" text="{SupplierID}"/>
+        <Link id="idLink" text="{SupplierID}" press="onClick"/>
+
+        <Label id="idLbl4" text="Quantity Per Unit"/>
+        <Text id="idLbl14" text="{QuantityPerUnit}"/>
+
+        <Label id="idLbl5" text="Unit Price"/>
+        <Text id="idLbl15" text="{UnitPrice}"/>
+
+        <Label id="idLbl6" text="Units In Stock"/>
+        <Text id="idLbl16" text="{UnitsInStock}"/>
+
+      </f:SimpleForm>
+
+    </content>
+  </Page>
+</mvc:View>

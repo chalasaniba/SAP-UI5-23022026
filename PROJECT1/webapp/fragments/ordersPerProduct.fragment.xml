@@ -1,0 +1,47 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m"  >
+<Dialog id="idDialog">
+<Table id="idOrdTable" items="{/Order_Details}" itemPress="onItemPress">
+        <headerToolbar>
+            <Toolbar id="idTb">
+                <ToolbarSpacer id="idTbs"></ToolbarSpacer>
+                <Button id="idBt1" icon="sap-icon://filter" tooltip="Select Suppliers to filter" press="onOrdPerProd"></Button>
+            </Toolbar>
+        </headerToolbar>
+        <columns>
+            <Column id="idC1">
+                <header>
+                    <Text id="idTxt1" text="ProductID" />
+                </header>
+            </Column>
+            <Column id="idC2">
+                <header>
+                    <Text id="idTxt2" text="Quantity" />
+                </header>
+            </Column>
+            <Column id="idC3" minScreenWidth="Tablet">
+                <header>
+                    <Text id="idTxt3" text="OrderID" />
+                </header>
+            </Column>
+            <Column id="idC4" minScreenWidth="Tablet" demandPopin="true">
+                <header> 
+                    <Text id="idTxt4" text="UnitPrice" />
+                </header>
+            </Column>
+        </columns>
+        <items>
+            <ColumnListItem id="idCl1" type="Navigation">
+                <cells>
+                    <Text id="idcTxt1" text="{ProductID}" />
+                    <Input id="idcTxt2" value="{Quantity}"  />
+                    <Text id="idcTxt3" text="{OrderID}" />
+                    <Text id="idcTxt4" text="{UnitPrice}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table>
+     <endButton>
+            <Button id= "idOBtn" text="Close" press="onOrdCloseDialog"/>
+        </endButton>
+   </Dialog>
+</core:FragmentDefinition>

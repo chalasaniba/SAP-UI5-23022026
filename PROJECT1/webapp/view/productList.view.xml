@@ -1,0 +1,17 @@
+<mvc:View controllerName="project1.controller.productList"
+xmlns:mvc="sap.ui.core.mvc"
+  xmlns:f="sap.ui.layout.form"
+  xmlns="sap.m">
+
+    <Page id="idProduct" title="Product List">
+        <List id="idProductList"
+             items= "{path : '/Products'}" itemPress="onSelectItem"> 
+          <items  >
+            <ObjectListItem id="idSlItem"
+                title="{ProductName}"
+                intro="{ProductID}"
+                type ="Active" />
+          </items>
+        </List>
+    </Page>
+  </mvc:View>
